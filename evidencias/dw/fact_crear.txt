@@ -1,0 +1,11 @@
++------------------+------------+
+| Tabla            | FilasAprox |
++------------------+------------+
+| DimClasificacion |          4 |
+| DimCliente       |        501 |
+| DimEvento        |          0 |
+| DimFecha         |        202 |
+| DimFuente        |        105 |
+| DimProducto      |        200 |
+| FactOpinion      |          0 |
++------------------+------------+
